@@ -1,0 +1,180 @@
+148.251.234.239 S_building_stress_2/denver_1       0.01635  comf 0.00054 en 0.00484 co2 0.01097 | day:0.0089 night:0.0070 weekend:0.0004  667.6s
+148.251.234.239 S_building_train_2/denver_1        0.00855  comf 0.00039 en 0.00255 co2 0.00561 | day:0.0049 night:0.0035 weekend:0.0001  1856.5s
+148.251.234.239 S_building_train_7/atlanta_1       0.00736  comf 0.00020 en 0.00224 co2 0.00493 | day:0.0049 night:0.0023 weekend:0.0002  659.2s
+148.251.234.239 S_building_train_7/fairbanks_1     0.06181  comf 0.00140 en 0.01811 co2 0.04230 | day:0.0368 night:0.0238 weekend:0.0013  659.8s
+148.251.234.239 S_building_train_7/minneapolis_1   0.03882  comf 0.00084 en 0.01142 co2 0.02656 | day:0.0283 night:0.0101 weekend:0.0004  655.4s
+148.251.234.239 S_building_train_8/minneapolis_3   0.00762  comf 0.00029 en 0.00242 co2 0.00491 | day:0.0047 night:0.0027 weekend:0.0002  575.6s
+148.251.234.239 T_building_train_2/atlanta_3       0.00295  comf 0.00015 en 0.00222 co2 0.00058 | day:0.0028 night:0.0001 weekend:0.0000  1873.2s
+148.251.234.239 T_building_train_2/denver_8        0.00440  comf 0.00023 en 0.00138 co2 0.00278 | day:0.0027 night:0.0016 weekend:0.0001  1849.0s
+148.251.234.239 T_building_train_2/fairbanks_2     0.01348  comf 0.00046 en 0.00385 co2 0.00917 | day:0.0063 night:0.0071 weekend:0.0001  1868.6s
+148.251.234.239 T_building_train_2/phoenix_6       0.00750  comf 0.00027 en 0.00587 co2 0.00136 | day:0.0065 night:0.0008 weekend:0.0002  1867.8s
+148.251.234.239 T_building_train_2/singapore_1     0.00493  comf 0.00028 en 0.00374 co2 0.00091 | day:0.0045 night:0.0004 weekend:0.0000  1879.5s
+148.251.234.239 T_building_train_4/atlanta_5       0.00664  comf 0.00030 en 0.00515 co2 0.00119 | day:0.0064 night:0.0003 weekend:0.0000  1391.6s
+148.251.234.239 T_building_train_4/denver_2        0.00573  comf 0.00020 en 0.00170 co2 0.00383 | day:0.0035 night:0.0021 weekend:0.0001  1379.0s
+148.251.234.239 T_building_train_4/fairbanks_4     0.00138  comf 0.00006 en 0.00061 co2 0.00070 | day:0.0008 night:0.0005 weekend:0.0001  1384.7s
+148.251.234.239 T_building_train_4/phoenix_8       0.00142  comf 0.00007 en 0.00076 co2 0.00059 | day:0.0010 night:0.0003 weekend:0.0001  1371.7s
+148.251.234.239 T_building_train_4/singapore_3     0.00697  comf 0.00033 en 0.00540 co2 0.00124 | day:0.0065 night:0.0005 weekend:0.0000  1382.9s
+148.251.234.239 T_building_train_7/denver_5        0.00437  comf 0.00013 en 0.00340 co2 0.00084 | day:0.0042 night:0.0001 weekend:0.0000  468.8s
+148.251.234.239 T_building_train_7/fairbanks_7     0.00847  comf 0.00020 en 0.00236 co2 0.00591 | day:0.0060 night:0.0023 weekend:0.0002  456.0s
+148.251.234.239 T_building_train_7/phoenix_3       0.00565  comf 0.00015 en 0.00445 co2 0.00105 | day:0.0055 night:0.0001 weekend:0.0000  457.3s
+148.251.234.239 T_building_train_7/singapore_6     0.00573  comf 0.00022 en 0.00447 co2 0.00104 | day:0.0054 night:0.0003 weekend:0.0000  451.3s
+148.251.234.239 T_building_train_8/atlanta_1       0.00507  comf 0.00021 en 0.00159 co2 0.00328 | day:0.0027 night:0.0022 weekend:0.0002  414.7s
+148.251.234.239 T_building_train_8/denver_6        0.00317  comf 0.00010 en 0.00244 co2 0.00063 | day:0.0030 night:0.0001 weekend:0.0000  408.1s
+148.251.234.239 MEAN v3_148.251.234.239 n=22 score=0.01038 comfort=0.00032 energy=0.00414 carbon=0.00593 | day=0.00711 night=0.00310 weekend=0.00017 | 2327s
+160.30.45.183 S_building_stress_4/singapore_5    0.00498  comf 0.00033 en 0.00378 co2 0.00087 | day:0.0046 night:0.0003 weekend:0.0000  1701.8s
+160.30.45.183 S_building_train_4/denver_1        0.01051  comf 0.00037 en 0.00311 co2 0.00703 | day:0.0067 night:0.0036 weekend:0.0002  1462.6s
+160.30.45.183 S_building_train_4/minneapolis_5   0.00440  comf 0.00022 en 0.00336 co2 0.00081 | day:0.0042 night:0.0002 weekend:0.0000  1508.0s
+160.30.45.183 T_building_train_5/atlanta_6       0.00432  comf 0.00024 en 0.00330 co2 0.00077 | day:0.0042 night:0.0002 weekend:0.0000  1583.9s
+160.30.45.183 MEAN v3_160.30.45.183 n=4 score=0.00605 comfort=0.00029 energy=0.00339 carbon=0.00237 | day=0.00493 night=0.00107 weekend=0.00005 | 1704s
+65.109.86.47 S_building_train_1/minneapolis_1   0.03092  comf 0.00132 en 0.00882 co2 0.02078 | day:0.0234 night:0.0073 weekend:0.0002  545.1s
+65.109.86.47 T_building_train_1/atlanta_2       0.00318  comf 0.00011 en 0.00144 co2 0.00163 | day:0.0024 night:0.0007 weekend:0.0000  546.8s
+65.109.86.47 T_building_train_1/denver_7        0.00186  comf 0.00007 en 0.00076 co2 0.00103 | day:0.0011 night:0.0006 weekend:0.0001  546.8s
+65.109.86.47 T_building_train_1/fairbanks_1     0.05854  comf 0.00236 en 0.01682 co2 0.03936 | day:0.0298 night:0.0243 weekend:0.0044  541.5s
+65.109.86.47 T_building_train_1/phoenix_5       0.01473  comf 0.00036 en 0.01169 co2 0.00269 | day:0.0132 night:0.0012 weekend:0.0003  551.5s
+65.109.86.47 T_building_train_1/singapore_8     0.00655  comf 0.00031 en 0.00500 co2 0.00124 | day:0.0062 night:0.0004 weekend:0.0000  547.9s
+65.109.86.47 MEAN v3_65.109.86.47 n=6 score=0.01930 comfort=0.00075 energy=0.00742 carbon=0.01112 | day=0.01268 night=0.00576 weekend=0.00086 | 1099s
+65.108.10.242 T_building_train_5/denver_3        0.00412  comf 0.00024 en 0.00125 co2 0.00263 | day:0.0030 night:0.0010 weekend:0.0001  756.4s
+65.108.10.242 T_building_train_5/fairbanks_5     0.00147  comf 0.00007 en 0.00108 co2 0.00032 | day:0.0014 night:0.0001 weekend:0.0000  756.7s
+65.108.10.242 T_building_train_5/phoenix_1       0.00238  comf 0.00012 en 0.00089 co2 0.00137 | day:0.0017 night:0.0007 weekend:0.0001  755.1s
+65.108.10.242 T_building_train_8/fairbanks_8     0.02619  comf 0.00091 en 0.00715 co2 0.01813 | day:0.0163 night:0.0096 weekend:0.0002  323.3s
+65.108.10.242 T_building_train_8/phoenix_4       0.01003  comf 0.00027 en 0.00793 co2 0.00182 | day:0.0085 night:0.0010 weekend:0.0005  325.5s
+65.108.10.242 T_building_train_8/singapore_7     0.00558  comf 0.00029 en 0.00427 co2 0.00101 | day:0.0051 night:0.0004 weekend:0.0000  321.9s
+65.108.10.242 MEAN v3_65.108.10.242 n=6 score=0.00830 comfort=0.00032 energy=0.00376 carbon=0.00422 | day=0.00600 night=0.00213 weekend=0.00016 | 1083s
+65.109.55.160 S_building_stress_3/phoenix_5      0.00741  comf 0.00029 en 0.00579 co2 0.00133 | day:0.0060 night:0.0008 weekend:0.0006  464.7s
+65.109.55.160 S_building_stress_5/atlanta_7      0.00165  comf 0.00017 en 0.00083 co2 0.00065 | day:0.0012 night:0.0005 weekend:0.0000  603.4s
+65.109.55.160 S_building_stress_6/fairbanks_6    0.00294  comf 0.00017 en 0.00103 co2 0.00174 | day:0.0016 night:0.0012 weekend:0.0001  515.4s
+65.109.55.160 T_building_train_5/singapore_4     0.00560  comf 0.00030 en 0.00431 co2 0.00100 | day:0.0052 night:0.0004 weekend:0.0000  790.0s
+65.109.55.160 T_building_train_7/atlanta_8       0.00698  comf 0.00020 en 0.00210 co2 0.00467 | day:0.0045 night:0.0023 weekend:0.0002  398.7s
+65.109.55.160 MEAN v3_65.109.55.160 n=5 score=0.00492 comfort=0.00023 energy=0.00281 carbon=0.00188 | day=0.00370 night=0.00102 weekend=0.00019 | 1256s
+135.181.129.31 S_building_stress_1/minneapolis_2  0.00903  comf 0.00028 en 0.00254 co2 0.00621 | day:0.0066 night:0.0023 weekend:0.0001  1232.2s
+135.181.129.31 S_building_train_2/minneapolis_8   0.00568  comf 0.00024 en 0.00167 co2 0.00377 | day:0.0036 night:0.0020 weekend:0.0001  964.5s
+135.181.129.31 S_building_train_5/fairbanks_3     0.01525  comf 0.00063 en 0.00411 co2 0.01050 | day:0.0105 night:0.0046 weekend:0.0001  761.8s
+135.181.129.31 MEAN v3_135.181.129.31 n=3 score=0.00999 comfort=0.00038 energy=0.00278 carbon=0.00683 | day=0.00690 night=0.00298 weekend=0.00011 | 1234s
+S_building_stress_1/minneapolis_2  0.00903  comf 0.00028 en 0.00254 co2 0.00621 | day:0.0066 night:0.0023 weekend:0.0001  1316.4s
+S_building_train_1/minneapolis_1   0.03118  comf 0.00135 en 0.00886 co2 0.02097 | day:0.0234 night:0.0069 weekend:0.0009  647.6s
+S_building_train_5/fairbanks_3     0.01525  comf 0.00063 en 0.00411 co2 0.01050 | day:0.0105 night:0.0046 weekend:0.0001  870.9s
+S_building_train_7/fairbanks_1     0.06178  comf 0.00166 en 0.01783 co2 0.04229 | day:0.0403 night:0.0154 weekend:0.0060  474.0s
+S_building_train_7/minneapolis_1   0.03951  comf 0.00084 en 0.01160 co2 0.02708 | day:0.0282 night:0.0093 weekend:0.0020  497.3s
+T_building_train_1/fairbanks_1     0.05514  comf 0.00304 en 0.01542 co2 0.03667 | day:0.0385 night:0.0131 weekend:0.0035  671.9s
+T_building_train_2/fairbanks_2     0.01337  comf 0.00076 en 0.00371 co2 0.00890 | day:0.0073 night:0.0059 weekend:0.0001  1091.1s
+T_building_train_8/fairbanks_8     0.02639  comf 0.00086 en 0.00719 co2 0.01833 | day:0.0162 night:0.0092 weekend:0.0010  446.1s
+MEAN v3b_cold8 n=8 score=0.03146 comfort=0.00118 energy=0.00891 carbon=0.02137 | day=0.02138 night=0.00835 weekend=0.00173 | 1318s
+S_building_train_7/fairbanks_1     0.06203  comf 0.00179 en 0.01783 co2 0.04242 | day:0.0411 night:0.0145 weekend:0.0065  592.8s
+T_building_train_1/fairbanks_1     0.05426  comf 0.00303 en 0.01511 co2 0.03612 | day:0.0410 night:0.0105 weekend:0.0028  759.9s
+MEAN COLD_K=300 n=2 score=0.05815 comfort=0.00241 energy=0.01647 carbon=0.03927 | day=0.04101 night=0.01250 weekend=0.00463 | 761s
+S_building_train_7/fairbanks_1     0.06163  comf 0.00178 en 0.01769 co2 0.04215 | day:0.0407 night:0.0145 weekend:0.0064  593.7s
+T_building_train_1/fairbanks_1     0.05335  comf 0.00376 en 0.01458 co2 0.03501 | day:0.0399 night:0.0106 weekend:0.0028  773.2s
+MEAN COLD_K=300 KI_BIAS=0 n=2 score=0.05749 comfort=0.00277 energy=0.01614 carbon=0.03858 | day=0.04032 night=0.01254 weekend=0.00463 | 775s
+S_building_train_7/fairbanks_1     0.06122  comf 0.00168 en 0.01761 co2 0.04193 | day:0.0401 night:0.0144 weekend:0.0067  576.0s
+T_building_train_1/fairbanks_1     0.05298  comf 0.00359 en 0.01452 co2 0.03486 | day:0.0396 night:0.0105 weekend:0.0028  763.7s
+MEAN COLD_K=300 KI_BIAS=0 FLOW_RETURN=false n=2 score=0.05710 comfort=0.00264 energy=0.01606 carbon=0.03840 | day=0.03986 night=0.01247 weekend=0.00476 | 766s
+S_building_train_7/fairbanks_1     0.06163  comf 0.00181 en 0.01773 co2 0.04209 | day:0.0400 night:0.0155 weekend:0.0061  595.2s
+T_building_train_1/fairbanks_1     0.05393  comf 0.00368 en 0.01482 co2 0.03542 | day:0.0379 night:0.0125 weekend:0.0036  759.6s
+MEAN KI_BIAS=0 n=2 score=0.05778 comfort=0.00275 energy=0.01628 carbon=0.03876 | day=0.03895 night=0.01401 weekend=0.00483 | 761s
+S_building_train_7/fairbanks_1     0.06138  comf 0.00161 en 0.01774 co2 0.04204 | day:0.0398 night:0.0153 weekend:0.0062  597.8s
+T_building_train_1/fairbanks_1     0.05423  comf 0.00277 en 0.01522 co2 0.03624 | day:0.0380 night:0.0134 weekend:0.0028  766.0s
+MEAN FLOW_RETURN=false n=2 score=0.05781 comfort=0.00219 energy=0.01648 carbon=0.03914 | day=0.03892 night=0.01437 weekend=0.00452 | 768s
+148.251.234.239 S_building_stress_2/denver_1       0.01631  comf 0.00052 en 0.00483 co2 0.01096 | day:0.0088 night:0.0071 weekend:0.0004  695.0s
+148.251.234.239 S_building_train_2/denver_1        0.00853  comf 0.00041 en 0.00254 co2 0.00558 | day:0.0049 night:0.0035 weekend:0.0001  1883.7s
+148.251.234.239 S_building_train_7/atlanta_1       0.00732  comf 0.00020 en 0.00222 co2 0.00490 | day:0.0049 night:0.0022 weekend:0.0002  690.1s
+148.251.234.239 S_building_train_7/fairbanks_1     0.06138  comf 0.00161 en 0.01774 co2 0.04204 | day:0.0398 night:0.0153 weekend:0.0062  691.9s
+148.251.234.239 S_building_train_7/minneapolis_1   0.03924  comf 0.00085 en 0.01151 co2 0.02688 | day:0.0279 night:0.0093 weekend:0.0021  689.0s
+148.251.234.239 S_building_train_8/minneapolis_3   0.00752  comf 0.00027 en 0.00239 co2 0.00486 | day:0.0046 night:0.0027 weekend:0.0002  615.8s
+148.251.234.239 T_building_train_2/atlanta_3       0.00295  comf 0.00015 en 0.00222 co2 0.00058 | day:0.0028 night:0.0001 weekend:0.0000  1898.4s
+148.251.234.239 T_building_train_2/denver_8        0.00438  comf 0.00024 en 0.00137 co2 0.00277 | day:0.0027 night:0.0016 weekend:0.0001  1885.8s
+148.251.234.239 T_building_train_2/fairbanks_2     0.01312  comf 0.00073 en 0.00365 co2 0.00873 | day:0.0071 night:0.0059 weekend:0.0001  1895.5s
+148.251.234.239 T_building_train_2/phoenix_6       0.00751  comf 0.00027 en 0.00588 co2 0.00136 | day:0.0065 night:0.0008 weekend:0.0002  1903.4s
+148.251.234.239 T_building_train_2/singapore_1     0.00493  comf 0.00028 en 0.00374 co2 0.00091 | day:0.0045 night:0.0004 weekend:0.0000  1898.6s
+148.251.234.239 T_building_train_4/atlanta_5       0.00664  comf 0.00030 en 0.00515 co2 0.00119 | day:0.0064 night:0.0003 weekend:0.0000  1373.6s
+148.251.234.239 T_building_train_4/denver_2        0.00568  comf 0.00020 en 0.00168 co2 0.00380 | day:0.0035 night:0.0021 weekend:0.0001  1363.3s
+148.251.234.239 T_building_train_4/fairbanks_4     0.00137  comf 0.00007 en 0.00062 co2 0.00069 | day:0.0008 night:0.0005 weekend:0.0001  1372.9s
+148.251.234.239 T_building_train_4/phoenix_8       0.00141  comf 0.00007 en 0.00076 co2 0.00058 | day:0.0010 night:0.0003 weekend:0.0001  1361.3s
+148.251.234.239 T_building_train_4/singapore_3     0.00697  comf 0.00033 en 0.00540 co2 0.00124 | day:0.0065 night:0.0005 weekend:0.0000  1370.7s
+148.251.234.239 T_building_train_7/denver_5        0.00437  comf 0.00014 en 0.00340 co2 0.00084 | day:0.0042 night:0.0001 weekend:0.0000  460.4s
+148.251.234.239 T_building_train_7/fairbanks_7     0.00842  comf 0.00020 en 0.00234 co2 0.00588 | day:0.0059 night:0.0023 weekend:0.0002  453.1s
+148.251.234.239 T_building_train_7/phoenix_3       0.00565  comf 0.00015 en 0.00445 co2 0.00105 | day:0.0055 night:0.0001 weekend:0.0000  450.9s
+148.251.234.239 T_building_train_7/singapore_6     0.00573  comf 0.00022 en 0.00447 co2 0.00104 | day:0.0054 night:0.0003 weekend:0.0000  448.9s
+148.251.234.239 T_building_train_8/atlanta_1       0.00503  comf 0.00021 en 0.00157 co2 0.00326 | day:0.0026 night:0.0022 weekend:0.0002  400.2s
+148.251.234.239 T_building_train_8/denver_6        0.00318  comf 0.00010 en 0.00244 co2 0.00063 | day:0.0030 night:0.0001 weekend:0.0000  402.6s
+148.251.234.239 MEAN A_148.251.234.239 n=22 score=0.01035 comfort=0.00034 energy=0.00411 carbon=0.00590 | day=0.00724 night=0.00263 weekend=0.00048 | 2349s
+160.30.45.183 S_building_stress_4/singapore_5    0.00498  comf 0.00034 en 0.00378 co2 0.00087 | day:0.0046 night:0.0003 weekend:0.0000  1561.6s
+160.30.45.183 S_building_train_4/denver_1        0.01046  comf 0.00035 en 0.00310 co2 0.00701 | day:0.0066 night:0.0037 weekend:0.0002  1403.9s
+160.30.45.183 S_building_train_4/minneapolis_5   0.00440  comf 0.00022 en 0.00336 co2 0.00081 | day:0.0042 night:0.0002 weekend:0.0000  1407.9s
+160.30.45.183 T_building_train_5/atlanta_6       0.00432  comf 0.00024 en 0.00330 co2 0.00077 | day:0.0042 night:0.0002 weekend:0.0000  1450.4s
+160.30.45.183 MEAN A_160.30.45.183 n=4 score=0.00604 comfort=0.00029 energy=0.00338 carbon=0.00237 | day=0.00491 night=0.00108 weekend=0.00005 | 1565s
+65.109.86.47 S_building_train_1/minneapolis_1   0.03066  comf 0.00115 en 0.00877 co2 0.02075 | day:0.0221 night:0.0076 weekend:0.0009  538.6s
+65.109.86.47 T_building_train_1/atlanta_2       0.00315  comf 0.00011 en 0.00143 co2 0.00162 | day:0.0024 night:0.0007 weekend:0.0000  541.4s
+65.109.86.47 T_building_train_1/denver_7        0.00186  comf 0.00007 en 0.00076 co2 0.00102 | day:0.0011 night:0.0006 weekend:0.0001  540.2s
+65.109.86.47 T_building_train_1/fairbanks_1     0.05423  comf 0.00277 en 0.01522 co2 0.03624 | day:0.0380 night:0.0134 weekend:0.0028  540.0s
+65.109.86.47 T_building_train_1/phoenix_5       0.01476  comf 0.00036 en 0.01171 co2 0.00269 | day:0.0132 night:0.0012 weekend:0.0004  544.8s
+65.109.86.47 T_building_train_1/singapore_8     0.00655  comf 0.00031 en 0.00501 co2 0.00124 | day:0.0062 night:0.0004 weekend:0.0000  541.8s
+65.109.86.47 MEAN A_65.109.86.47 n=6 score=0.01854 comfort=0.00079 energy=0.00715 carbon=0.01059 | day=0.01384 night=0.00399 weekend=0.00071 | 1086s
+65.108.10.242 T_building_train_5/denver_3        0.00409  comf 0.00024 en 0.00124 co2 0.00261 | day:0.0030 night:0.0010 weekend:0.0001  754.3s
+65.108.10.242 T_building_train_5/fairbanks_5     0.00148  comf 0.00007 en 0.00108 co2 0.00032 | day:0.0014 night:0.0001 weekend:0.0000  750.7s
+65.108.10.242 T_building_train_5/phoenix_1       0.00237  comf 0.00012 en 0.00089 co2 0.00136 | day:0.0016 night:0.0007 weekend:0.0001  754.5s
+65.108.10.242 T_building_train_8/fairbanks_8     0.02577  comf 0.00078 en 0.00704 co2 0.01795 | day:0.0157 night:0.0092 weekend:0.0009  323.4s
+65.108.10.242 T_building_train_8/phoenix_4       0.01004  comf 0.00027 en 0.00794 co2 0.00183 | day:0.0085 night:0.0010 weekend:0.0005  323.3s
+65.108.10.242 T_building_train_8/singapore_7     0.00558  comf 0.00029 en 0.00427 co2 0.00101 | day:0.0051 night:0.0004 weekend:0.0000  321.5s
+65.108.10.242 MEAN A_65.108.10.242 n=6 score=0.00822 comfort=0.00030 energy=0.00374 carbon=0.00418 | day=0.00588 night=0.00206 weekend=0.00028 | 1079s
+65.109.55.160 S_building_stress_3/phoenix_5      0.00742  comf 0.00029 en 0.00580 co2 0.00133 | day:0.0060 night:0.0008 weekend:0.0006  439.6s
+65.109.55.160 S_building_stress_5/atlanta_7      0.00164  comf 0.00017 en 0.00083 co2 0.00064 | day:0.0012 night:0.0005 weekend:0.0000  570.5s
+65.109.55.160 S_building_stress_6/fairbanks_6    0.00294  comf 0.00018 en 0.00102 co2 0.00174 | day:0.0016 night:0.0012 weekend:0.0001  490.2s
+65.109.55.160 T_building_train_5/singapore_4     0.00560  comf 0.00030 en 0.00431 co2 0.00100 | day:0.0052 night:0.0004 weekend:0.0000  750.3s
+65.109.55.160 T_building_train_7/atlanta_8       0.00693  comf 0.00020 en 0.00208 co2 0.00465 | day:0.0045 night:0.0023 weekend:0.0002  365.7s
+65.109.55.160 MEAN A_65.109.55.160 n=5 score=0.00491 comfort=0.00023 energy=0.00281 carbon=0.00187 | day=0.00368 night=0.00103 weekend=0.00019 | 1191s
+135.181.129.31 S_building_stress_1/minneapolis_2  0.00880  comf 0.00027 en 0.00247 co2 0.00605 | day:0.0064 night:0.0023 weekend:0.0001  1206.0s
+135.181.129.31 S_building_train_2/minneapolis_8   0.00565  comf 0.00023 en 0.00167 co2 0.00376 | day:0.0035 night:0.0020 weekend:0.0001  942.2s
+135.181.129.31 S_building_train_5/fairbanks_3     0.01507  comf 0.00060 en 0.00406 co2 0.01040 | day:0.0103 night:0.0047 weekend:0.0001  735.0s
+135.181.129.31 MEAN A_135 n=3 score=0.00984 comfort=0.00037 energy=0.00273 carbon=0.00674 | day=0.00674 night=0.00299 weekend=0.00011 | 1207s
+148.251.234.239 S_building_stress_2/denver_1       0.01625  comf 0.00054 en 0.00481 co2 0.01091 | day:0.0088 night:0.0070 weekend:0.0004  647.4s
+148.251.234.239 S_building_train_2/denver_1        0.00853  comf 0.00040 en 0.00254 co2 0.00558 | day:0.0049 night:0.0035 weekend:0.0001  1845.1s
+148.251.234.239 S_building_train_7/atlanta_1       0.00734  comf 0.00020 en 0.00223 co2 0.00491 | day:0.0049 night:0.0023 weekend:0.0002  649.4s
+148.251.234.239 S_building_train_7/fairbanks_1     0.06099  comf 0.00160 en 0.01761 co2 0.04178 | day:0.0394 night:0.0154 weekend:0.0062  645.9s
+148.251.234.239 S_building_train_7/minneapolis_1   0.03905  comf 0.00085 en 0.01146 co2 0.02675 | day:0.0277 night:0.0093 weekend:0.0021  648.0s
+148.251.234.239 S_building_train_8/minneapolis_3   0.00752  comf 0.00027 en 0.00239 co2 0.00486 | day:0.0046 night:0.0027 weekend:0.0002  575.2s
+148.251.234.239 T_building_train_2/atlanta_3       0.00295  comf 0.00015 en 0.00222 co2 0.00058 | day:0.0028 night:0.0001 weekend:0.0000  1866.7s
+148.251.234.239 T_building_train_2/denver_8        0.00437  comf 0.00023 en 0.00137 co2 0.00277 | day:0.0027 night:0.0016 weekend:0.0001  1870.5s
+148.251.234.239 T_building_train_2/fairbanks_2     0.01294  comf 0.00062 en 0.00363 co2 0.00869 | day:0.0070 night:0.0058 weekend:0.0001  1843.2s
+148.251.234.239 T_building_train_2/phoenix_6       0.00751  comf 0.00027 en 0.00588 co2 0.00136 | day:0.0065 night:0.0008 weekend:0.0002  1870.5s
+148.251.234.239 T_building_train_2/singapore_1     0.00493  comf 0.00028 en 0.00374 co2 0.00091 | day:0.0045 night:0.0004 weekend:0.0000  1861.0s
+148.251.234.239 T_building_train_4/atlanta_5       0.00664  comf 0.00030 en 0.00515 co2 0.00119 | day:0.0064 night:0.0003 weekend:0.0000  1386.6s
+148.251.234.239 T_building_train_4/denver_2        0.00567  comf 0.00020 en 0.00168 co2 0.00379 | day:0.0035 night:0.0021 weekend:0.0001  1366.8s
+148.251.234.239 T_building_train_4/fairbanks_4     0.00137  comf 0.00007 en 0.00062 co2 0.00069 | day:0.0008 night:0.0005 weekend:0.0001  1375.7s
+148.251.234.239 T_building_train_4/phoenix_8       0.00141  comf 0.00007 en 0.00076 co2 0.00058 | day:0.0010 night:0.0003 weekend:0.0001  1370.9s
+148.251.234.239 T_building_train_4/singapore_3     0.00697  comf 0.00033 en 0.00540 co2 0.00124 | day:0.0065 night:0.0005 weekend:0.0000  1380.6s
+148.251.234.239 T_building_train_7/denver_5        0.00437  comf 0.00014 en 0.00340 co2 0.00084 | day:0.0043 night:0.0001 weekend:0.0000  458.7s
+148.251.234.239 T_building_train_7/fairbanks_7     0.00843  comf 0.00019 en 0.00235 co2 0.00589 | day:0.0059 night:0.0024 weekend:0.0002  456.6s
+148.251.234.239 T_building_train_7/phoenix_3       0.00565  comf 0.00015 en 0.00445 co2 0.00105 | day:0.0055 night:0.0001 weekend:0.0000  452.9s
+148.251.234.239 T_building_train_7/singapore_6     0.00573  comf 0.00022 en 0.00447 co2 0.00104 | day:0.0054 night:0.0003 weekend:0.0000  450.5s
+148.251.234.239 T_building_train_8/atlanta_1       0.00501  comf 0.00020 en 0.00157 co2 0.00324 | day:0.0026 night:0.0023 weekend:0.0002  401.1s
+148.251.234.239 T_building_train_8/denver_6        0.00318  comf 0.00010 en 0.00244 co2 0.00063 | day:0.0030 night:0.0001 weekend:0.0000  400.8s
+148.251.234.239 MEAN B_148.251.234.239 n=22 score=0.01031 comfort=0.00033 energy=0.00410 carbon=0.00588 | day=0.00721 night=0.00263 weekend=0.00047 | 2319s
+160.30.45.183 S_building_stress_4/singapore_5    0.00498  comf 0.00034 en 0.00378 co2 0.00087 | day:0.0046 night:0.0003 weekend:0.0000  1581.5s
+160.30.45.183 S_building_train_4/denver_1        0.01044  comf 0.00035 en 0.00309 co2 0.00700 | day:0.0066 night:0.0037 weekend:0.0002  1405.2s
+160.30.45.183 S_building_train_4/minneapolis_5   0.00440  comf 0.00022 en 0.00336 co2 0.00081 | day:0.0042 night:0.0002 weekend:0.0000  1395.7s
+160.30.45.183 T_building_train_5/atlanta_6       0.00432  comf 0.00024 en 0.00330 co2 0.00077 | day:0.0042 night:0.0002 weekend:0.0000  1481.1s
+160.30.45.183 MEAN B_160.30.45.183 n=4 score=0.00603 comfort=0.00029 energy=0.00338 carbon=0.00236 | day=0.00490 night=0.00109 weekend=0.00005 | 1584s
+65.109.86.47 S_building_train_1/minneapolis_1   0.03031  comf 0.00129 en 0.00861 co2 0.02041 | day:0.0225 night:0.0069 weekend:0.0010  537.1s
+65.109.86.47 T_building_train_1/atlanta_2       0.00315  comf 0.00011 en 0.00143 co2 0.00162 | day:0.0024 night:0.0007 weekend:0.0000  542.1s
+65.109.86.47 T_building_train_1/denver_7        0.00186  comf 0.00007 en 0.00076 co2 0.00102 | day:0.0011 night:0.0006 weekend:0.0001  536.7s
+65.109.86.47 T_building_train_1/fairbanks_1     0.05321  comf 0.00351 en 0.01465 co2 0.03505 | day:0.0376 night:0.0128 weekend:0.0029  540.3s
+65.109.86.47 T_building_train_1/phoenix_5       0.01476  comf 0.00036 en 0.01171 co2 0.00269 | day:0.0132 night:0.0012 weekend:0.0004  545.7s
+65.109.86.47 T_building_train_1/singapore_8     0.00655  comf 0.00031 en 0.00501 co2 0.00124 | day:0.0062 night:0.0004 weekend:0.0000  542.6s
+65.109.86.47 MEAN B_65.109.86.47 n=6 score=0.01831 comfort=0.00094 energy=0.00703 carbon=0.01034 | day=0.01382 night=0.00376 weekend=0.00072 | 1086s
+65.108.10.242 T_building_train_5/denver_3        0.00409  comf 0.00024 en 0.00124 co2 0.00261 | day:0.0030 night:0.0010 weekend:0.0001  755.3s
+65.108.10.242 T_building_train_5/fairbanks_5     0.00148  comf 0.00007 en 0.00108 co2 0.00032 | day:0.0014 night:0.0001 weekend:0.0000  756.7s
+65.108.10.242 T_building_train_5/phoenix_1       0.00237  comf 0.00013 en 0.00089 co2 0.00136 | day:0.0016 night:0.0007 weekend:0.0001  758.3s
+65.108.10.242 T_building_train_8/fairbanks_8     0.02573  comf 0.00081 en 0.00702 co2 0.01790 | day:0.0156 night:0.0092 weekend:0.0009  323.5s
+65.108.10.242 T_building_train_8/phoenix_4       0.01004  comf 0.00027 en 0.00794 co2 0.00183 | day:0.0085 night:0.0010 weekend:0.0005  326.3s
+65.108.10.242 T_building_train_8/singapore_7     0.00558  comf 0.00029 en 0.00427 co2 0.00101 | day:0.0051 night:0.0004 weekend:0.0000  322.0s
+65.108.10.242 MEAN B_65.108.10.242 n=6 score=0.00821 comfort=0.00030 energy=0.00374 carbon=0.00417 | day=0.00587 night=0.00207 weekend=0.00028 | 1084s
+65.109.55.160 S_building_stress_3/phoenix_5      0.00742  comf 0.00029 en 0.00580 co2 0.00133 | day:0.0060 night:0.0008 weekend:0.0006  436.7s
+65.109.55.160 S_building_stress_5/atlanta_7      0.00164  comf 0.00017 en 0.00083 co2 0.00064 | day:0.0012 night:0.0005 weekend:0.0000  557.3s
+65.109.55.160 S_building_stress_6/fairbanks_6    0.00294  comf 0.00018 en 0.00102 co2 0.00173 | day:0.0016 night:0.0012 weekend:0.0001  481.8s
+65.109.55.160 T_building_train_5/singapore_4     0.00560  comf 0.00030 en 0.00431 co2 0.00100 | day:0.0052 night:0.0004 weekend:0.0000  749.5s
+65.109.55.160 T_building_train_7/atlanta_8       0.00694  comf 0.00021 en 0.00209 co2 0.00464 | day:0.0045 night:0.0023 weekend:0.0002  362.3s
+65.109.55.160 MEAN B_65.109.55.160 n=5 score=0.00491 comfort=0.00023 energy=0.00281 carbon=0.00187 | day=0.00369 night=0.00103 weekend=0.00019 | 1188s
+135.181.129.31 S_building_stress_1/minneapolis_2  0.00879  comf 0.00027 en 0.00247 co2 0.00605 | day:0.0064 night:0.0023 weekend:0.0001  1186.5s
+135.181.129.31 S_building_train_2/minneapolis_8   0.00565  comf 0.00024 en 0.00166 co2 0.00375 | day:0.0036 night:0.0020 weekend:0.0001  932.7s
+135.181.129.31 S_building_train_5/fairbanks_3     0.01502  comf 0.00060 en 0.00405 co2 0.01037 | day:0.0102 night:0.0046 weekend:0.0001  726.7s
+135.181.129.31 MEAN B_135 n=3 score=0.00982 comfort=0.00037 energy=0.00273 carbon=0.00672 | day=0.00674 night=0.00297 weekend=0.00011 | 1188s

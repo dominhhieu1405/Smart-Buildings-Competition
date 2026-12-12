@@ -1,0 +1,13 @@
+subset,test,ref_baseline,ref_score,v8_lobo_score,delta,delta_pct,v8_comfort,v8_energy,v8_carbon,v8_day,v8_night
+probe6,hard/building_train_7/fairbanks_1,VietPlusV5,0.053374,0.052847,-0.000527,-0.99%,0.002472,0.014760,0.035615,0.040332,0.012514
+probe6,train/building_train_1/fairbanks_1,VietPlusV5,0.038223,0.038008,-0.000215,-0.56%,0.000145,0.010685,0.027178,0.031773,0.006235
+probe6,train/building_train_1/phoenix_5,VietPlusV5,0.012245,0.011916,-0.000329,-2.69%,0.000004,0.009680,0.002232,0.011182,0.000734
+probe6,train/building_train_1/singapore_8,VietPlusV5,0.006605,0.006592,-0.000013,-0.20%,0.000009,0.005297,0.001285,0.006305,0.000287
+probe6,train/building_train_4/denver_2,VietPlusV5,0.002958,0.002915,-0.000042,-1.43%,0.000057,0.000906,0.001952,0.002033,0.000882
+probe6,train/building_train_8/phoenix_4,VietPlusV5,0.008620,0.008571,-0.000050,-0.57%,0.000006,0.006960,0.001605,0.007892,0.000678
+rest6,hard/building_stress_2/denver_1,R2_I_whiten,0.010167,0.009974,-0.000193,-1.90%,0.000081,0.002894,0.006999,0.005454,0.004520
+rest6,hard/building_train_1/minneapolis_1,R2_I_whiten,0.013198,0.013142,-0.000056,-0.42%,0.000092,0.003712,0.009338,0.011152,0.001990
+rest6,hard/building_train_5/fairbanks_3,R2_I_whiten,0.015383,0.015387,+0.000004,+0.03%,0.000256,0.004024,0.011106,0.013076,0.002311
+rest6,train/building_train_2/singapore_1,R2_I_whiten,0.004225,0.004229,+0.000004,+0.09%,0.000004,0.003396,0.000828,0.004030,0.000199
+rest6,train/building_train_8/atlanta_1,R2_I_whiten,0.001863,0.001852,-0.000010,-0.54%,0.000027,0.000681,0.001145,0.001314,0.000539
+rest6,train/building_train_8/fairbanks_8,R2_I_whiten,0.013639,0.013633,-0.000006,-0.04%,0.000103,0.003499,0.010032,0.010435,0.003193
